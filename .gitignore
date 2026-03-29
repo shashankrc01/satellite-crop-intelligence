@@ -3,4 +3,5 @@ venv/
 .vscode/
 env/
 data/
-results/
+results/results/checkpoints/*.pth
+results/checkpoints/*.pt
